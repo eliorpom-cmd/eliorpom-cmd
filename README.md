@@ -3,7 +3,7 @@ $ whoami
 Elior · 18 · French Alps · byelior.dev
 
 $ ls ~/now
-antipode/   tbd-1.3.1/   freepark-1.3/   lgtm.md/   drawn-qr/   radiance/
+antipode/   tbd-1.3.1/   freepark-1.2/   lgtm.md/   drawn-qr/   radiance/
 ```
 
 I design, build and ship software. Native apps mostly, web when it’s the right tool.
