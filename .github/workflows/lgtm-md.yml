@@ -20,7 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       # Pinned to a release, since a moving tag runs whatever code it points to on this account.
-      - uses: eliorpom-cmd/lgtm.md@v1.1.0
+      - uses: eliorpom-cmd/lgtm.md@b567acf161943120fb82b4bff8de4bdfd2e95f15
         with:
           # Read-only token, so private contributions and languages are counted.
           token: ${{ secrets.LGTM_MD_TOKEN }}
